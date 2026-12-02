@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Listings - Accommodation</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #222;
+  line-height: 1.6;
+}
+
+.section {
+  max-width: 950px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.section h2 {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 20px;
+}
+
+/* Search bar */
+.search-box {
+  background-color: rgb(224, 244, 176);
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.search-box input,
+.search-box select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  flex: 1;
+  min-width: 140px;
+}
+
+button {
+  padding: 10px 25px;
+  background-color: #f59e0b;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #d97706;
+}
+
+/* Each listing: image on the left, details on the right */
+.row {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  background-color: rgb(236, 199, 199);
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 25px;
+  margin-bottom: 25px;
+}
+
+.row img {
+  width: 40%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.row .text {
+  flex: 1;
+}
+
+.row h3 {
+  color: #1e3a8a;
+  margin: 5px 0;
+}
+
+.tag {
+  display: inline-block;
+  background-color: #dbeafe;
+  color: #1e3a8a;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 13px;
+}
+
+.price {
+  color: #16a34a;
+  font-weight: bold;
+  font-size: 20px;
+  margin: 8px 0 12px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 8px 18px;
+  background-color: #1e3a8a;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background-color: #172554;
+}
+
+/* On small screens, stack image above text */
+@media (max-width: 650px) {
+  .row {
+    flex-direction: column;
+  }
+  .row img {
+    width: 100%;
+  }
+}
+
+footer {
+  background-color: #adbbe2;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="section">
+  <h2>Available Accommodation</h2>
+
+  <form class="search-box">
+    <input type="text" placeholder="Location">
+    <input type="number" placeholder="Max budget (Rs.)">
+    <select>
+      <option>Flat</option>
+      <option>PG</option>
+    </select>
+    <button type="submit">Search</button>
+  </form>
+
+  <!-- Listing 1 -->
+  <div class="row">
+    <img src="img p 6.jpeg" alt="Sunrise PG room">
+    <div class="text">
+      
+      <h3>Sunrise PG</h3>
+      <p>1 km from university</p>
+      <p>Wi-Fi, meals, laundry</p>
+      <p class="price">Rs. 6,200 / month</p>
+      <a class="btn" href="details.html">View Details</a>
+    </div>
+  </div>
+
+  <!-- Listing 2 -->
+  <div class="row">
+    <img src="img p 7.jpeg" alt="Green Residency flat">
+    <div class="text">
+      
+      <h3>Green Residency</h3>
+      <p>2 km from university</p>
+      <p>Furnished, parking</p>
+      <p class="price">Rs. 12,000 / month</p>
+      <a class="btn" href="details.html">View Details</a>
+    </div>
+  </div>
+
+  <!-- Listing 3 -->
+  <div class="row">
+    <img src="img p 5.jpeg" alt="Scholar's Nest PG room">
+    <div class="text">
+      
+      <h3>Scholar's Nest PG</h3>
+      <p>3 km from university</p>
+      <p>Wi-Fi, AC, study room</p>
+      <p class="price">Rs. 6,000 / month</p>
+      <a class="btn" href="details.html">View Details</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>Made by Kartavya Yadav | Fundamentals of Web Design</p>
+</footer>
+
+</body>
+</html>
